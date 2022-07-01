@@ -11,9 +11,8 @@ The Belovezh Accords (['Agreement establishing the Commonwealth of Independent S
 "We, the Republic of Belarus, the Russian Federation (RSFSR) and Ukraine, as founder States of the Union of Soviet Socialist Republics and signatories of the Union Treaty of 1922 ... hereby declare that the Union of Soviet Socialist Republics as a
 subject of international law and a geopolitical reality *no longer exists*" 
 
-the Alma-Ata declaration: 
+[the Alma-Ata declaration](https://web.archive.org/web/20010122033300/http://lcweb2.loc.gov/frd/cs/belarus/by_appnc.html ): 
 "With the formation of the Commonwealth of Independent States the USSR *ceases to exist*"
-https://web.archive.org/web/20010122033300/http://lcweb2.loc.gov/frd/cs/belarus/by_appnc.html 
 
 ### How did representatives of the Russian government occupy a seat in the UN, including the seat of a permanent member of the Security Council? 
 
