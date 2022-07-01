@@ -1,7 +1,7 @@
 ### Who are permanent members of the UN Security Council? 
 
 Art. [23 (1)](https://www.un.org/en/about-us/un-charter/chapter-5) of the UN Charter: 
-"The Republic of China, France, *the Union of Soviet Socialist Republics*, the United Kingdom of Great Britain and Northern Ireland, and the United States of America shall be permanent members of the Security Council"
+"The Republic of China, France, **the Union of Soviet Socialist Republics**, the United Kingdom of Great Britain and Northern Ireland, and the United States of America shall be permanent members of the Security Council"
 
 ### Does the Union of Soviet Socialist Republics still exists? 
 
@@ -12,6 +12,7 @@ The Belovezh Accords (['Agreement establishing the Commonwealth of Independent S
 subject of international law and a geopolitical reality *no longer exists*" 
 
 [the Alma-Ata declaration](https://web.archive.org/web/20010122033300/http://lcweb2.loc.gov/frd/cs/belarus/by_appnc.html ): 
+
 "With the formation of the Commonwealth of Independent States the USSR *ceases to exist*"
 
 ### How did representatives of the Russian government occupy a seat in the UN, including the seat of a permanent member of the Security Council? 
